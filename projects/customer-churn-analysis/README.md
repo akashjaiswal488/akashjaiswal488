@@ -106,4 +106,4 @@ Python · Pandas · SQL · Data quality · EDA · Classification · scikit-learn
 
 ## Project status
 
-Source code and reproducible workflow are provided. Model metrics and charts are generated locally when the pipeline is run; no performance results are claimed until that run has been completed.
+Source code and reproducible workflow are provided. The GitHub Actions workflow has completed successfully and the verified model results are documented above. The native Power BI `.pbix` report remains a local build step.
