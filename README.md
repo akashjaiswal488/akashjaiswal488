@@ -31,12 +31,17 @@ A data analytics capstone exploring mutual fund information through data prepara
 
 *The repository is temporarily private while I review its dataset provenance and documentation.*
 
-## Additional Analytics Project
+## Additional Analytics Projects
 
 ### Retail Sales Analytics — Python & SQL
 An end-to-end case study with a transparent synthetic dataset, KPI definitions, data-quality checklist, monthly and regional analysis, customer repeat-purchase analysis, Pandas workflow and SQL queries.
 
 [Explore the case study](projects/retail-sales-analytics/README.md) · [Open portfolio website](https://akashjaiswal488.github.io/akashjaiswal488/)
+
+### Customer Churn Analysis — Python, SQL & Machine Learning
+A reproducible churn analysis using IBM's public sample dataset, with data-quality checks, segmentation, SQL, preprocessing pipelines, model comparison and evaluation.
+
+[Explore the case study](projects/customer-churn-analysis/README.md)
 
 ## Connect
 
