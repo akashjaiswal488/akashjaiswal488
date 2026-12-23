@@ -61,6 +61,35 @@ The download script verifies the expected SHA-256 digest. It fails rather than s
 - Compare a majority-class baseline, Logistic Regression and Random Forest.
 - Report confusion matrix, precision, recall, F1 and ROC-AUC. Select a threshold only on validation data if tuning is added.
 
+## Verified model results — 23 December 2026
+
+The GitHub Actions run completed successfully (run ID `51288898206`). The results below were read from the uploaded workflow artifact, generated with a stratified 80/20 split and random state 42.
+
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 73.81% | 50.43% | **78.34%** | **61.36%** | **0.8413** |
+| Random Forest | **75.87%** | **53.44%** | 70.59% | 60.83% | 0.8348 |
+| Majority baseline | 73.46% | 0.00% | 0.00% | 0.00% | 0.5000 |
+
+**Selected interpretation:** Logistic Regression has the higher recall and ROC-AUC in this run, while Random Forest has higher accuracy and precision. If the use case is to flag more customers who may churn, Logistic Regression is the more recall-oriented candidate at this default threshold. Its precision of about 50% means many flagged customers did not churn in the held-out sample; outreach capacity and intervention cost matter.
+
+### Logistic Regression confusion matrix
+
+| Actual / Predicted | No churn | Churn |
+|---|---:|---:|
+| No churn | 747 | 288 |
+| Churn | 81 | 293 |
+
+The test set contains 1,409 records (374 churn cases). At this threshold, the model identified 293 of 374 churn cases and incorrectly flagged 288 non-churn cases.
+
+### Data-quality result
+
+The source snapshot contained 7,043 records. The data-quality report found 11 missing values in `TotalCharges` (0.16%); the model pipeline imputes numeric missing values using the training-set median. No other missing fields were reported by this run.
+
+**Important limitations:** These are one-run holdout metrics, not proof of future performance. The baseline accuracy is deceptively high because the majority class dominates; compare recall, F1 and ROC-AUC as well. No hyperparameter tuning or threshold optimization was performed. Use temporal validation and calibration before any real deployment. Predictions are not causal explanations and should not trigger customer actions without human review.
+
+**Run provenance:** [GitHub Actions run #51288898206](https://github.com/akashjaiswal488/akashjaiswal488/actions/runs/51288898206). Download the `customer-churn-analysis-results` artifact for generated charts, CSV reports and fitted pipelines. Artifacts expire after 30 days.
+
 ## Interpretation and limitations
 
 This is a cross-sectional labelled sample, not a time-series of monthly customer snapshots. A random held-out test split estimates performance on similar records; it does not prove future-month performance or causation. Churn predictions are prioritization signals, not reasons to treat customers differently without review. Evaluate recall alongside precision because unnecessary retention outreach has a cost. Avoid claiming a retention campaign will reduce churn unless tested with an appropriate experiment.
