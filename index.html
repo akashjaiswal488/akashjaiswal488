@@ -26,7 +26,53 @@ section.section{padding:105px 0;border-bottom:1px solid var(--line)}.section-top
 @media(max-width:850px){.hero{grid-template-columns:1fr;min-height:auto;padding:85px 0 70px}.hero-visual{min-height:330px}.orbit{width:300px}.section-top{display:block}.section-intro{margin-top:15px}.about-grid{grid-template-columns:1fr;gap:25px}.about-stamp{min-height:170px}.about-stamp span{font-size:76px}.process{grid-template-columns:repeat(2,1fr)}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:1px solid var(--line)}.contact-panel{display:block}.contact-actions{margin-top:25px}}
 @media(max-width:620px){.wrap{width:min(var(--max),calc(100% - 32px))}.nav{height:66px}.menu-toggle{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 22px 24px;background:#0b1119;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.navlinks.open{display:flex}.hero{padding:68px 0 50px}.hero h1{font-size:clamp(49px,14vw,72px)}.lead{font-size:16px}.hero-visual{min-height:285px}.orbit{width:250px}.label-a{right:-9%}.label-b{left:-10%}.ticker-track{font-size:10px}.section.section{padding:76px 0}.preview-grid{grid-template-columns:1fr}.metric-row{gap:6px}.metric strong{font-size:23px}.metric span{font-size:9px}.feature-head{align-items:flex-start;flex-direction:column}.project-grid,.skill-groups,.capability-grid{grid-template-columns:1fr}.project{min-height:230px}.process{grid-template-columns:1fr}.step{border-right:0;border-bottom:1px solid var(--line)!important}.step:last-child{border-bottom:0!important}.footer{display:block;line-height:2}.footer span{display:block;margin-top:8px}.contact-actions .btn{flex:1}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
- .ai-preview{margin:14px 0 5px;border:1px solid rgba(156,235,210,.2);background:linear-gradient(135deg,#101e2b,#0b121b);padding:13px;min-height:128px}.ai-preview-top{display:flex;align-items:center;gap:5px;color:#7890a5;font:8px ui-monospace,monospace;letter-spacing:.12em}.ai-preview-top i{width:5px;height:5px;border-radius:50%;background:#9cebd2}.ai-preview-top span{margin-left:7px}.ai-preview-body{display:grid;grid-template-columns:76px 1fr;gap:12px;margin-top:13px}.ai-preview-side{display:grid;gap:5px}.ai-preview-side b{font:7px ui-monospace,monospace;color:#91a6b8;border:1px solid rgba(180,200,220,.13);padding:4px}.ai-preview-main strong{font-size:10px;color:#eaf2f8}.ai-preview-bar{height:5px;background:#233647;margin:8px 0 10px}.ai-preview-bar i{display:block;width:72%;height:100%;background:linear-gradient(90deg,#9cebd2,#8ac8ff)}.ai-preview-stats{display:flex;gap:16px;color:#71869a;font:7px ui-monospace,monospace}.ai-preview-stats b{color:#b7d8d0;font-size:9px}</style>
+ .ai-preview{margin:14px 0 5px;border:1px solid rgba(156,235,210,.2);background:linear-gradient(135deg,#101e2b,#0b121b);padding:13px;min-height:128px}.ai-preview-top{display:flex;align-items:center;gap:5px;color:#7890a5;font:8px ui-monospace,monospace;letter-spacing:.12em}.ai-preview-top i{width:5px;height:5px;border-radius:50%;background:#9cebd2}.ai-preview-top span{margin-left:7px}.ai-preview-body{display:grid;grid-template-columns:76px 1fr;gap:12px;margin-top:13px}.ai-preview-side{display:grid;gap:5px}.ai-preview-side b{font:7px ui-monospace,monospace;color:#91a6b8;border:1px solid rgba(180,200,220,.13);padding:4px}.ai-preview-main strong{font-size:10px;color:#eaf2f8}.ai-preview-bar{height:5px;background:#233647;margin:8px 0 10px}.ai-preview-bar i{display:block;width:72%;height:100%;background:linear-gradient(90deg,#9cebd2,#8ac8ff)}.ai-preview-stats{display:flex;gap:16px;color:#71869a;font:7px ui-monospace,monospace}.ai-preview-stats b{color:#b7d8d0;font-size:9px}
+/* Mobile overflow and narrow-screen layout corrections */
+@media(max-width:620px){
+  .wrap,.hero,.hero-copy,.hero-visual,.section,.section-top,.feature,
+  .feature-head,.project,.capability,.skill-group,.about-copy,.contact-panel{
+    min-width:0;max-width:100%;
+  }
+  .hero{width:100%;grid-template-columns:minmax(0,1fr);gap:22px}
+  .hero-copy{width:100%;overflow-wrap:anywhere}
+  .eyebrow{display:flex;flex-wrap:wrap;align-items:flex-start;line-height:1.65;letter-spacing:.13em}
+  .hero h1{max-width:100%;font-size:clamp(43px,11.8vw,58px);letter-spacing:-.075em;overflow-wrap:normal}
+  .hero h1 .outline{font-size:.78em;letter-spacing:-.075em;white-space:normal;overflow-wrap:anywhere}
+  .lead{width:100%;max-width:100%;font-size:16px;overflow-wrap:anywhere}
+  .hero-actions{width:100%;gap:10px}
+  .hero-actions .btn{max-width:100%;white-space:normal}
+  .hero-note{max-width:100%;overflow-wrap:anywhere;line-height:1.8}
+  .hero-visual{width:100%;min-height:270px;overflow:hidden}
+  .orbit{width:min(250px,76vw)}
+  .orbit-label{font-size:8px;padding:7px 8px;letter-spacing:.04em}
+  .label-a{right:0}.label-b{left:0}
+  .feature{width:100%;padding:20px 16px}
+  .feature-head{align-items:flex-start;flex-direction:column;gap:12px}
+  .feature .pill{max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.7}
+  .feature h3{font-size:clamp(26px,8vw,34px);overflow-wrap:anywhere}
+  .feature-copy{max-width:100%;overflow-wrap:anywhere}
+  .preview-grid{grid-template-columns:minmax(0,1fr);width:100%}
+  .preview,.preview img{max-width:100%;width:100%}
+  .metric-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .metric{min-width:0}
+  .metric span{overflow-wrap:anywhere;letter-spacing:.06em}
+  .section-top{align-items:flex-start;flex-direction:column}
+  .section-intro{max-width:100%;overflow-wrap:anywhere}
+  .project-grid,.capability-grid,.skill-groups{grid-template-columns:minmax(0,1fr)}
+  .project-grid>* ,.capability-grid>*{min-width:0}
+  .about-grid{grid-template-columns:minmax(0,1fr)}
+  .contact-actions{width:100%}
+  .ticker{max-width:100%}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 28px)}
+  .hero h1{font-size:clamp(40px,11vw,46px)}
+  .hero h1 .outline{font-size:.74em}
+  .hero-actions .btn{padding:12px 13px}
+  .feature{padding:18px 13px}
+}
+
+</style>
 </head>
 <body>
 <div class="nav-shell"><header class="wrap nav"><a class="brand" href="#top" aria-label="Akash Jaiswal home">AKASH<b>.</b></a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">MENU</button><nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#work">Work</a><a href="#capabilities">Capabilities</a><a href="#skills">Toolkit</a><a href="#about">About</a><a href="resume/">Resume</a><a class="nav-cta" href="#contact">Let's connect ↗</a></nav></header></div>
