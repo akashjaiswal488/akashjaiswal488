@@ -1,0 +1,14 @@
+{
+  "name": "Churn Intelligence — Midnight Mint",
+  "dataColors": [
+    "#75DCC2",
+    "#8FB7F2",
+    "#E69A9A",
+    "#C5A5F4",
+    "#E6C47A",
+    "#7FC5D6"
+  ],
+  "background": "#0B111B",
+  "foreground": "#F2F5FA",
+  "tableAccent": "#75DCC2"
+}
