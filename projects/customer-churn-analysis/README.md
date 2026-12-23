@@ -65,7 +65,7 @@ The download script verifies the expected SHA-256 digest. It fails rather than s
 
 This is a cross-sectional labelled sample, not a time-series of monthly customer snapshots. A random held-out test split estimates performance on similar records; it does not prove future-month performance or causation. Churn predictions are prioritization signals, not reasons to treat customers differently without review. Evaluate recall alongside precision because unnecessary retention outreach has a cost. Avoid claiming a retention campaign will reduce churn unless tested with an appropriate experiment.
 
-## Dashboard suggestions
+## Interactive browser dashboard\n\nOpen [`dashboard/index.html`](dashboard/index.html) through GitHub Pages or serve the project folder locally. It loads the IBM sample CSV in the browser and renders customer KPIs and churn breakdowns. Internet access is required. It is a browser-based companion, not a native Power BI report.\n\n## Automated training\n\nA GitHub Actions workflow is included at `.github/workflows/customer-churn-analysis.yml`. Open the repository's **Actions** tab, choose **Customer churn analysis**, then select **Run workflow** to download and verify the dataset, run EDA, train the models, and upload the outputs and model files as a 30-day workflow artifact. GitHub may require Actions to be enabled for the repository.\n\n## Dashboard suggestions
 
 - Executive: customers, churned customers, churn rate, average tenure and monthly charges.
 - Drivers: churn rate by contract, tenure band, payment method and internet service.
