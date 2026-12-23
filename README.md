@@ -6,7 +6,7 @@ I build practical projects across data analytics, business intelligence, full-st
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9cebd2?style=for-the-badge)](https://akashjaiswal488.github.io/akashjaiswal488/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/akash-jaiswal-120363398)
-[![Resume](https://img.shields.io/badge/Resume-View-111827?style=for-the-badge)](https://akashjaiswal488.github.io/akashjaiswal488/resume/)
+[![Resume](https://img.shields.io/badge/Resume-View-111827?style=for-the-badge)](https://akashjaiswal488.github.io/akashjaiswal488/resume/)\n[![Job Kit](https://img.shields.io/badge/Job%20Kit-Interview%20Prep-526477?style=for-the-badge)](career-kit/DATA_ANALYST_JOB_KIT.md)
 
 ---
 
