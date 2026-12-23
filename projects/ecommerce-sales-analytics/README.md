@@ -1,77 +1,106 @@
-# E-commerce Sales & Business Intelligence
+# E-commerce Sales Analytics
 
-An end-to-end retail analytics case study using the **UCI Online Retail** transactional dataset. The project demonstrates data cleaning, exploratory analysis, SQL business questions, customer RFM segmentation and Power BI reporting preparation.
+A portfolio project exploring the **UCI Online Retail** dataset with a three-page Power BI report. It covers sales performance, product ranking, customer and order patterns, and practical business implications.
+
+> **Revenue is sales value, not profit.** The dataset does not contain product costs or operating expenses, so profit and margin cannot be calculated.
+
+## Business problem
+
+A retailer needs a clear view of sales performance across time, products, countries, and customer activity. This report brings core commercial KPIs together and helps an analyst identify where sales are concentrated, when orders occur, and which products contribute most to sales value.
 
 ## Dataset and attribution
 
-- Source: Daqing Chen, *Online Retail* (2015), UCI Machine Learning Repository.
-- DOI: https://doi.org/10.24432/C5BW33
-- Official dataset page: https://archive.ics.uci.edu/dataset/352/online%2Bretail
-- 541,909 transaction-line records, covering 1 December 2010 to 9 December 2011.
-- Currency: GBP (£).
-- License: Creative Commons Attribution 4.0 (CC BY 4.0).
+- **Dataset:** Online Retail, UCI Machine Learning Repository
+- **DOI:** [10.24432/C5BW33](https://doi.org/10.24432/C5BW33)
+- **Original source:** Daqing Chen, *Online Retail* (2015)
+- **Source records:** 541,909 transaction lines
+- **Observed period:** 1 December 2010–9 December 2011
+- **Currency:** GBP (£)
 
-The dataset describes a UK-based non-store online retailer selling gifts. It is historical, cross-sectional transaction data—not current market data.
+The source is historical transaction data for a UK-based online retailer. Results describe this sample and should not be read as current market performance.
 
-## Business questions
+## Tools and technologies
 
-1. How do revenue and order volumes change month to month?
-2. Which countries and products contribute the most sales?
-3. What is the average order value?
-4. How much revenue comes from repeat customers?
-5. Which weekdays and hours are busiest?
-6. Which customers are recent, warm, at risk or inactive?
-7. How significant are returns and cancelled invoices?
+- Microsoft Power BI Desktop
+- DAX measures and Power Query
+- Python, pandas and SQLite in the companion analysis workflow
+- SQL for reusable business questions
+- GitHub Actions for reproducible analysis
 
-## Project structure
+## Data preparation and model
 
-See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field definitions and the Power BI semantic model. The workflow runs `src/validate_outputs.py` after analysis to reconcile CSV, SQLite and summary totals before publishing the artifact.
+The companion pipeline validates the source workbook, removes duplicate transaction lines, and separates cancelled invoices and non-positive quantity or price lines from positive sales reporting. Customer IDs can be missing: those rows remain in overall sales reporting, while customer-specific measures only count identified IDs.
 
-- `src/analyze.py` — download, validation, cleaning, EDA, RFM, SQLite and charts.
-- `sql/business_questions.sql` — reusable analyst queries.
-- `sql/schema.sql` — database table and index reference.
-- `powerbi/` — Power Query, DAX and dashboard build specification.
-- `.github/workflows/ecommerce-analysis.yml` — reproducible GitHub Actions run.
-- `outputs/` — generated CSVs, SQLite database, chart images and data-quality summary (download from Actions artifact).
+The Power BI report uses a single `sales` fact table. It includes invoice, product, date, quantity, unit price, customer, country and derived time fields. `InvoiceNo` is text so invoice identifiers retain their intended form. Revenue is calculated from quantity and unit price. The report uses year and country slicers on the Sales Overview page.
 
-## Run locally
+See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field definitions and [INSIGHTS.md](INSIGHTS.md) for the analysis findings and caveats.
 
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python src/analyze.py
-```
+## KPI definitions
 
-The script downloads the official UCI workbook when it is not present locally. Generated outputs are written to `outputs/`.
+| KPI | Verified value | Definition |
+|---|---:|---|
+| Total Revenue GBP | **£10,642,110.80** | Sum of sales-line revenue in the report context |
+| Total Orders | **19,960** | Distinct invoice numbers |
+| Total Quantity Sold | **5,572,420** | Sum of transaction-line quantity |
+| Unique Customers | **4,338** | Distinct nonblank customer IDs |
+| Average Order Value | **£533.17** | Total Revenue GBP ÷ Total Orders |
 
-## Revenue and data-quality definitions
+These are sales measures for the supplied report context. They are not profit measures.
 
-- Sales revenue = positive quantity × positive unit price on non-cancelled invoices.
-- Invoice numbers beginning with `C` are treated as cancellations and excluded from sales.
-- Negative-quantity rows and cancellation lines are reported separately as return/cancellation activity. They are not silently mixed into sales revenue.
-- Rows without a customer ID remain in overall sales reporting but are excluded from customer-level RFM calculations.
-- Revenue is not profit: the source does not provide cost of goods, shipping expense, tax or marketing spend.
-- Average order value is calculated from invoice-level revenue, not from average line-item price.
-- Customer RFM labels use recency bands for exploration; they are not validated propensity predictions.
+## Dashboard pages
 
-## Verified results
+### 1. Sales Overview
+Five KPI cards, monthly revenue trend, revenue by country, and Year and Country slicers. Use this page to review overall sales and compare time periods or markets.
 
-See [verified findings](INSIGHTS.md) for the actual figures from the successful automated run, including data-quality coverage, sales concentration and caveats. The run produced 13 output files in its downloadable Actions artifact.
+### 2. Product Performance
+Revenue and quantity comparisons, a product detail table, and a revenue-ranked Top 10 product view. The blank product code is excluded from product-level visuals.
 
-## Power BI
+### 3. Customer & Order Insights
+Unique customer and average order value cards, orders by weekday and hour, and a country/customer summary table. Use this page to explore order timing and geographic customer activity.
 
-Use `outputs/cleaned_sales.csv` as the fact table. Open `powerbi/transform.m` and update the local file path. Add measures from `powerbi/measures.dax`. Follow `powerbi/dashboard_spec.md` to build a three-page report: Executive Overview, Product & Geography, and Customer Behaviour.
+## Dashboard screenshots
 
-## Automated run
+### Sales Overview
+![Sales Overview dashboard](powerbi/screenshots/sales-overview.jpg)
 
-Open the repository Actions tab and run **E-commerce sales analysis**. The workflow downloads the official dataset, runs the pipeline and uploads an `ecommerce-sales-analysis-results` artifact for 30 days.
+### Product Performance
+![Product Performance dashboard](powerbi/screenshots/product-performance.jpg)
 
-## Limitations
+### Customer & Order Insights
+![Customer and Order Insights dashboard](powerbi/screenshots/customer-order-insights.jpg)
 
-This dataset ends in December 2011 and is not representative of current e-commerce patterns. The data has no product costs, so profit and margin cannot be calculated. The project is a portfolio analysis, not a live retailer dashboard or forecast.
+## Key findings
 
-## Skills demonstrated
+- The United Kingdom contributes **£9,001,744.09**, approximately **84.6%** of the **£10,642,110.80** revenue total.
+- **November 2011** is the highest-revenue month in the sample at **£1,503,866.78** across **2,769** invoices.
+- The recorded order count peaks at **12:00** with **3,220** invoices.
+- Thursday has the highest weekday revenue among recorded days. Saturday has no source rows, so it should not be interpreted as evidence of zero demand.
+- The Top 10 product chart ranks ten nonblank product codes by revenue. High-value one-off orders can affect product rankings.
 
-Python · Pandas · Data cleaning · EDA · SQL · SQLite · KPI design · Customer segmentation · Power BI · Reproducible analysis · Business communication
+## Business recommendations
+
+1. Prioritize UK performance monitoring because the sample is highly concentrated in that market; evaluate international markets separately.
+2. Investigate the September–November rise in the observed period, but treat it as a historical pattern rather than a forecast or proof of campaign impact.
+3. Pair product revenue with units and order frequency before making assortment decisions, especially for products with possible one-off bulk orders.
+4. Use weekday and hour patterns to guide further staffing or promotion analysis, validating them against current operational data first.
+5. Track returns and cancellations separately from sales revenue, and reconcile them with refund records before estimating their financial impact.
+
+## Limitations and data caveats
+
+- Data ends on 9 December 2011 and is not representative of current e-commerce behavior.
+- Revenue is **not profit**; costs, margins, shipping, tax, marketing and operating expenses are not supplied.
+- **135,080** source rows have no CustomerID. Customer-level measures cover identified customers only.
+- Cancellation and return line values are not reconciled refund amounts.
+- Hourly patterns use the source timestamps; the dataset does not provide a normalized global time zone.
+- Findings are descriptive and do not establish causality or forecast future performance.
+
+## Access the Power BI report
+
+Download the [refined Power BI Desktop report](powerbi/ecommerce-sales-analytics-portfolio-final.pbix). Open it with Microsoft Power BI Desktop. The report is provided as a portfolio artifact; the UCI source workbook remains available from the [dataset record](https://doi.org/10.24432/C5BW33).
+
+## Project files
+
+- `dashboard/` — companion web dashboard
+- `powerbi/` — DAX, Power Query and report documentation
+- `powerbi/screenshots/` — refined report page screenshots
+- `sql/` and `src/` — analysis queries and pipeline scripts
