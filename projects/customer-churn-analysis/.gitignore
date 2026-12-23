@@ -1,0 +1,1 @@
+data/raw/*\n!data/raw/.gitkeep\noutputs/*\n!outputs/.gitkeep\nmodels/*\n!models/.gitkeep\n.venv/\n__pycache__/\n*.py[cod]\n.ipynb_checkpoints/\n
