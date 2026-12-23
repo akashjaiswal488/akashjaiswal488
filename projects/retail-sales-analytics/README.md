@@ -35,7 +35,7 @@ Requires Python 3.10+.
 python -m venv .venv
 # Windows: .venv\\Scripts\\activate
 # macOS/Linux: source .venv/bin/activate
-pip install pandas
+pip install -r requirements.txt
 python src/analyze_sales.py
 ```
 
