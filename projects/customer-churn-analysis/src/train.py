@@ -34,16 +34,17 @@ def main() -> None:
     numeric = X.select_dtypes(include=["number"]).columns.tolist()
     categorical = X.select_dtypes(exclude=["number"]).columns.tolist()
 
-    def make_preprocessor():\n        return ColumnTransformer([
-        ("numeric", Pipeline([
-            ("imputer", SimpleImputer(strategy="median")),
-            ("scaler", StandardScaler()),
-        ]), numeric),
-        ("categorical", Pipeline([
-            ("imputer", SimpleImputer(strategy="most_frequent")),
-            ("encoder", OneHotEncoder(handle_unknown="ignore")),
-        ]), categorical),
-    ])
+    def make_preprocessor():
+        return ColumnTransformer([
+            ("numeric", Pipeline([
+                ("imputer", SimpleImputer(strategy="median")),
+                ("scaler", StandardScaler()),
+            ]), numeric),
+            ("categorical", Pipeline([
+                ("imputer", SimpleImputer(strategy="most_frequent")),
+                ("encoder", OneHotEncoder(handle_unknown="ignore")),
+            ]), categorical),
+        ])
 
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=0.20, random_state=42, stratify=y
@@ -64,15 +65,14 @@ def main() -> None:
         model.fit(X_train, y_train)
         pred = model.predict(X_test)
         probability = model.predict_proba(X_test)[:, 1] if hasattr(model, "predict_proba") else None
-        row = {
+        results.append({
             "model": name,
             "accuracy": accuracy_score(y_test, pred),
             "precision": precision_score(y_test, pred, zero_division=0),
             "recall": recall_score(y_test, pred, zero_division=0),
             "f1": f1_score(y_test, pred, zero_division=0),
             "roc_auc": roc_auc_score(y_test, probability) if probability is not None else None,
-        }
-        results.append(row)
+        })
         if name != "majority_baseline":
             joblib.dump(model, MODELS / f"{name}.joblib")
         if name == "logistic_regression":
@@ -84,6 +84,7 @@ def main() -> None:
                 index=["actual_no_churn", "actual_churn"],
                 columns=["predicted_no_churn", "predicted_churn"],
             ).to_csv(OUT / "logistic_confusion_matrix.csv")
+
     metrics = pd.DataFrame(results).sort_values("roc_auc", ascending=False, na_position="last")
     metrics.to_csv(OUT / "model_comparison.csv", index=False)
     (OUT / "run_metadata.json").write_text(json.dumps({
