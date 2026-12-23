@@ -17,7 +17,7 @@ def main():
     missing = [name for name in required if not (OUT / name).exists()]
     assert not missing, f"Missing outputs: {missing}"
     summary = json.loads((OUT / "data_quality_summary.json").read_text())
-    sales = pd.read_csv(OUT / "cleaned_sales.csv")
+    sales = pd.read_csv(OUT / "cleaned_sales.csv", dtype={"InvoiceNo": "string", "StockCode": "string"}, low_memory=False)
     monthly = pd.read_csv(OUT / "monthly_sales.csv")
     customers = pd.read_csv(OUT / "customer_rfm.csv")
     assert len(sales) == summary["sales_lines"], "Sales row count mismatch"
