@@ -1,0 +1,32 @@
+name: E-commerce sales analysis
+on:
+  push:
+    paths:
+      - 'projects/ecommerce-sales-analytics/**'
+      - '.github/workflows/ecommerce-sales-analysis.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/ecommerce-sales-analytics
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: projects/ecommerce-sales-analytics/requirements.txt
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Download, clean, analyze and export
+        run: python src/analyze.py
+      - name: Upload analysis outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: ecommerce-sales-analysis-results
+          path: projects/ecommerce-sales-analytics/outputs/
+          retention-days: 30
