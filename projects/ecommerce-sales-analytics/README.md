@@ -54,6 +54,10 @@ The script downloads the official UCI workbook when it is not present locally. G
 - Average order value is calculated from invoice-level revenue, not from average line-item price.
 - Customer RFM labels use recency bands for exploration; they are not validated propensity predictions.
 
+## Verified results
+
+See [verified findings](INSIGHTS.md) for the actual figures from the successful automated run, including data-quality coverage, sales concentration and caveats. The run produced 13 output files in its downloadable Actions artifact.
+
 ## Power BI
 
 Use `outputs/cleaned_sales.csv` as the fact table. Open `powerbi/transform.m` and update the local file path. Add measures from `powerbi/measures.dax`. Follow `powerbi/dashboard_spec.md` to build a three-page report: Executive Overview, Product & Geography, and Customer Behaviour.
