@@ -32,31 +32,36 @@ I build practical projects across data analytics, business intelligence, full-st
 
 ## Featured work
 
-### 1. AI Interview Proctor — AI-assisted candidate intelligence
+### 1. Mutual Fund Analytics — Bluestock internship capstone
+
+A Business Intelligence capstone covering data preparation, structured storage, SQL analysis, financial performance and risk-oriented measures, investor-behaviour analysis and dashboard-oriented reporting.
+
+**Stack:** Python, Pandas, NumPy, SQLite, SQL, Jupyter, Power BI.
+
+[Read the public internship overview](https://akashjaiswal488.github.io/akashjaiswal488/projects/bluestock-internship/) · [Source repository (private during data provenance review)](https://github.com/akashjaiswal488/Bluestock_MF_Capstone)
+
+### 2. E-commerce Sales Analytics
+
+A reproducible retail transaction analysis with data cleaning, KPI definitions, SQL and Python workflows, Power BI reporting, documented insights and explicit data-quality limitations.
+
+[Explore the case study](projects/ecommerce-sales-analytics/) · [View project files](projects/ecommerce-sales-analytics/README.md)
+
+### 3. Customer Churn Analysis & Prediction
+
+A reproducible customer churn study using IBM's public sample dataset, leakage-aware preprocessing, exploratory analysis and model comparison with a majority baseline.
+
+[Explore the case study](projects/customer-churn-analysis/) · [View project files](projects/customer-churn-analysis/README.md)
+
+### 4. AI Interview Proctor — AI-assisted candidate intelligence
+
 A full-stack platform connecting career exploration, aptitude and technical assessments, AI interview workflows, proctoring signals, performance feedback and adaptive learning. Includes a separate company portal for candidate review and recruitment workflows.
 
 **Stack:** Next.js 16, React 19, TypeScript, Python, FastAPI, SQLAlchemy, Pydantic, Groq API, MediaPipe Tasks Vision.
 
 [Read the case study](https://akashjaiswal488.github.io/akashjaiswal488/projects/ai-interview-proctor/) · [Source repository (private)](https://github.com/akashjaiswal488/AI-INTERVIEW-PROCTOR)
 
-### 2. Mutual Fund Analytics — Bluestock internship capstone
-An end-to-end analytics project with Python ETL, SQLite data modeling, SQL analysis, financial performance and risk metrics, investor-behaviour analysis and a four-page Power BI dashboard.
-
-**Stack:** Python, Pandas, NumPy, SQLite, SQL, Jupyter, Power BI.
-
-[Source repository (private during data provenance review)](https://github.com/akashjaiswal488/Bluestock_MF_Capstone)
-
-### 3. E-commerce Sales Analytics
-A reproducible retail transaction analysis with data cleaning, KPI definitions, SQL and Python workflows, Power BI reporting, documented insights and explicit data-quality limitations.
-
-[Explore the case study](projects/ecommerce-sales-analytics/) · [View project files](projects/ecommerce-sales-analytics/README.md)
-
-### 4. Customer Churn Analysis & Prediction
-A reproducible customer churn study using IBM's public sample dataset, leakage-aware preprocessing, exploratory analysis and model comparison with a majority baseline.
-
-[Explore the case study](projects/customer-churn-analysis/) · [View project files](projects/customer-churn-analysis/README.md)
-
 ### 5. FinBridge — Loan management platform
+
 A full-stack loan-origination and operations platform covering borrower workflows, lender and loan-product catalogs, document processing, role-based access and operational administration.
 
 **Stack:** Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, SQLAlchemy.
