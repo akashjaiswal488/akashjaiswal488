@@ -1,12 +1,25 @@
+// Core executive KPIs
 Customers = DISTINCTCOUNT(telco_churn[customerID])
-
-Churned Customers =
-CALCULATE([Customers], telco_churn[Churn] = "Yes")
-
+Churned Customers = CALCULATE([Customers], KEEPFILTERS(telco_churn[Churn] = "Yes"))
+Retained Customers = CALCULATE([Customers], KEEPFILTERS(telco_churn[Churn] = "No"))
 Churn Rate = DIVIDE([Churned Customers], [Customers])
-
-Average Tenure = AVERAGE(telco_churn[tenure])
-
+Retention Rate = DIVIDE([Retained Customers], [Customers])
+Average Tenure (Months) = AVERAGE(telco_churn[tenure])
 Average Monthly Charges = AVERAGE(telco_churn[MonthlyCharges])
-
 Average Total Charges = AVERAGE(telco_churn[TotalCharges])
+
+// Segment benchmarking
+Churn Rate — Overall Benchmark = CALCULATE([Churn Rate], REMOVEFILTERS(telco_churn))
+Churn Rate vs Overall (pp) = ([Churn Rate] - [Churn Rate — Overall Benchmark]) * 100
+Missing Total Charges Rows = CALCULATE(COUNTROWS(telco_churn), ISBLANK(telco_churn[TotalCharges]))
+
+// Fixed experiment metrics: these must not respond to report slicers.
+LR ROC-AUC = 0.8413
+LR Recall = 0.7834
+LR Precision = 0.5043
+LR F1 = 0.6136
+RF ROC-AUC = 0.8348
+RF Recall = 0.7059
+RF Precision = 0.5344
+RF F1 = 0.6083
+Test Set Size = 1409
