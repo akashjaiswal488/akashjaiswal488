@@ -1,53 +1,90 @@
 # Akash Jaiswal
 
-**Data Analytics | AI & Machine Learning**
+**B.E. Data Engineering Student · Data Analytics · AI & Machine Learning**
 
-Engineering student interested in using data to understand real-world problems and building practical, data-driven solutions.
+I build practical projects across data analytics, business intelligence, full-stack development and AI-assisted applications. I enjoy turning complex workflows and raw data into useful tools, clear insights and well-documented solutions.
 
-I enjoy exploring datasets, uncovering patterns, creating visual reports, and learning how intelligent systems can turn information into useful decisions.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-9cebd2?style=for-the-badge)](https://akashjaiswal488.github.io/akashjaiswal488/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/akash-jaiswal-120363398)
+[![Resume](https://img.shields.io/badge/Resume-View-111827?style=for-the-badge)](https://akashjaiswal488.github.io/akashjaiswal488/resume/)
 
 ---
 
-## Focus Areas
+## Focus areas
 
-- **Data Analytics** — data cleaning, exploratory analysis, and extracting meaningful insights
-- **Data Visualization** — dashboards and clear, decision-oriented reporting
-- **AI & Machine Learning** — learning model development, evaluation, and practical applications
-- **Continuous Learning** — strengthening my technical foundation through hands-on projects
+- **Data analytics & BI** — Python, SQL, Excel, Power BI, exploratory analysis and dashboard storytelling.
+- **AI & machine learning** — model evaluation, AI-assisted workflows, computer vision and applied ML.
+- **Full-stack engineering** — React, Next.js, TypeScript, FastAPI, REST APIs and relational databases.
+- **Engineering practices** — data validation, testing, documentation, version control and deployment workflows.
 
-## Tools & Technologies
+## Technology toolkit
 
-| Area | Tools |
+| Area | Technologies |
 |---|---|
-| Programming & analysis | Python, SQL |
-| Data handling | Pandas, NumPy |
-| Visualization | Power BI, Matplotlib |
-| Workflow | Jupyter Notebook, Git, GitHub |
+| Programming & analysis | Python, SQL, JavaScript, TypeScript, C |
+| Data science | Pandas, NumPy, scikit-learn, TensorFlow, OpenCV |
+| BI & visualization | Power BI, DAX, Power Query, Matplotlib |
+| Web | React, Next.js, Tailwind CSS |
+| Backend & data | FastAPI, Pydantic, SQLAlchemy, PostgreSQL, MySQL, SQLite |
+| Tools | Git, GitHub, Jupyter Notebook, Google Colab, VS Code |
 
-## Selected Work
+## Featured work
 
-### Mutual Fund Analytics Platform
-A data analytics capstone exploring mutual fund information through data preparation, exploratory analysis, SQL queries, financial metrics, and Power BI dashboards.
+### 1. AI Interview Proctor — AI-assisted candidate intelligence
+A full-stack platform connecting career exploration, aptitude and technical assessments, AI interview workflows, proctoring signals, performance feedback and adaptive learning. Includes a separate company portal for candidate review and recruitment workflows.
 
-*The repository is temporarily private while I review its dataset provenance and documentation.*
+**Stack:** Next.js 16, React 19, TypeScript, Python, FastAPI, SQLAlchemy, Pydantic, Groq API, MediaPipe Tasks Vision.
 
-## Additional Analytics Projects
+[Read the case study](https://akashjaiswal488.github.io/akashjaiswal488/projects/ai-interview-proctor/) · [Source repository (private)](https://github.com/akashjaiswal488/AI-INTERVIEW-PROCTOR)
 
-### Retail Sales Analytics — Python & SQL
-An end-to-end case study with a transparent synthetic dataset, KPI definitions, data-quality checklist, monthly and regional analysis, customer repeat-purchase analysis, Pandas workflow and SQL queries.
+### 2. Mutual Fund Analytics — Bluestock internship capstone
+An end-to-end analytics project with Python ETL, SQLite data modeling, SQL analysis, financial performance and risk metrics, investor-behaviour analysis and a four-page Power BI dashboard.
 
-[Explore the case study](projects/retail-sales-analytics/README.md) · [Open portfolio website](https://akashjaiswal488.github.io/akashjaiswal488/)
+**Stack:** Python, Pandas, NumPy, SQLite, SQL, Jupyter, Power BI.
 
-### Customer Churn Analysis — Python, SQL & Machine Learning
-A reproducible churn analysis using IBM's public sample dataset, with data-quality checks, segmentation, SQL, preprocessing pipelines, model comparison and evaluation.
+[Source repository (private during data provenance review)](https://github.com/akashjaiswal488/Bluestock_MF_Capstone)
 
-[Explore the case study](projects/customer-churn-analysis/README.md)
+### 3. E-commerce Sales Analytics
+A reproducible retail transaction analysis with data cleaning, KPI definitions, SQL and Python workflows, Power BI reporting, documented insights and explicit data-quality limitations.
+
+[Explore the case study](projects/ecommerce-sales-analytics/) · [View project files](projects/ecommerce-sales-analytics/README.md)
+
+### 4. Customer Churn Analysis & Prediction
+A reproducible customer churn study using IBM's public sample dataset, leakage-aware preprocessing, exploratory analysis and model comparison with a majority baseline.
+
+[Explore the case study](projects/customer-churn-analysis/) · [View project files](projects/customer-churn-analysis/README.md)
+
+### 5. FinBridge — Loan management platform
+A full-stack loan-origination and operations platform covering borrower workflows, lender and loan-product catalogs, document processing, role-based access and operational administration.
+
+**Stack:** Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, SQLAlchemy.
+
+[Live application](https://fin-bridge-three.vercel.app/) · [Source repository (private)](https://github.com/akashjaiswal488/FinBridge)
+
+---
+
+## Experience
+
+**Data Analyst Intern — Bluestock Fintech**  
+24 July 2026 – 24 September 2026
+
+Worked on data cleaning, preprocessing, exploratory analysis, reporting and dashboard-oriented analytics using Python, SQL, Excel and Power BI. Contributed to a Business Intelligence capstone project.
+
+## Certifications & job simulations
+
+- Deloitte — Data Analytics Job Simulation (Forage)
+- Tata — Data Visualisation: Empowering Business with Effective Insights (Forage)
+- Citi — Markets Quantitative Analysis Job Simulation (Forage)
+- Microsoft Excel
+- Microsoft Power BI
+- Flutter Development
 
 ## Connect
 
-- [LinkedIn](https://linkedin.com/in/akash-jaiswal-120363398)
-- [GitHub](https://github.com/akashjaiswal488)
+- Portfolio: https://akashjaiswal488.github.io/akashjaiswal488/
+- LinkedIn: https://linkedin.com/in/akash-jaiswal-120363398
+- GitHub: https://github.com/akashjaiswal488
 
 ---
 
-*Learning continuously. Building thoughtfully. Improving with every project.*
+*Learning continuously. Building thoughtfully. Communicating results honestly.*
