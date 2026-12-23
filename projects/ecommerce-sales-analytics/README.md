@@ -25,6 +25,8 @@ The dataset describes a UK-based non-store online retailer selling gifts. It is 
 
 ## Project structure
 
+See [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for field definitions and the Power BI semantic model. The workflow runs `src/validate_outputs.py` after analysis to reconcile CSV, SQLite and summary totals before publishing the artifact.
+
 - `src/analyze.py` — download, validation, cleaning, EDA, RFM, SQLite and charts.
 - `sql/business_questions.sql` — reusable analyst queries.
 - `sql/schema.sql` — database table and index reference.
