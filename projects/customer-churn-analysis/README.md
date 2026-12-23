@@ -94,7 +94,19 @@ The source snapshot contained 7,043 records. The data-quality report found 11 mi
 
 This is a cross-sectional labelled sample, not a time-series of monthly customer snapshots. A random held-out test split estimates performance on similar records; it does not prove future-month performance or causation. Churn predictions are prioritization signals, not reasons to treat customers differently without review. Evaluate recall alongside precision because unnecessary retention outreach has a cost. Avoid claiming a retention campaign will reduce churn unless tested with an appropriate experiment.
 
-## Interactive browser dashboard\n\nOpen [`dashboard/index.html`](dashboard/index.html) through GitHub Pages or serve the project folder locally. It loads the IBM sample CSV in the browser and renders customer KPIs and churn breakdowns. Internet access is required. It is a browser-based companion, not a native Power BI report.\n\n## Automated training\n\nA GitHub Actions workflow is included at `.github/workflows/customer-churn-analysis.yml`. Open the repository's **Actions** tab, choose **Customer churn analysis**, then select **Run workflow** to download and verify the dataset, run EDA, train the models, and upload the outputs and model files as a 30-day workflow artifact. GitHub may require Actions to be enabled for the repository.\n\n## Dashboard suggestions
+## Interactive browser dashboard
+
+Open [`dashboard/index.html`](dashboard/index.html) through GitHub Pages. The dashboard loads the IBM sample CSV in the browser and provides customer KPIs, segment filters, churn breakdowns, monthly-charge analysis and fixed model evaluation results. Internet access is required. It is a browser-based companion, not a native Power BI report.
+
+## Automated training
+
+A GitHub Actions workflow is included at `.github/workflows/customer-churn-analysis.yml`. The verified run [#51288898206](https://github.com/akashjaiswal488/akashjaiswal488/actions/runs/51288898206) completed successfully and uploaded generated outputs and fitted models as a 30-day artifact.
+
+## Power BI report kit
+
+The [`powerbi/`](powerbi/) folder contains a Power Query transformation, DAX measures, theme, model evaluation tables, three-page report specification and build checklist. The native `.pbix` file still needs to be created and validated in Power BI Desktop.
+
+## Dashboard suggestions
 
 - Executive: customers, churned customers, churn rate, average tenure and monthly charges.
 - Drivers: churn rate by contract, tenure band, payment method and internet service.
