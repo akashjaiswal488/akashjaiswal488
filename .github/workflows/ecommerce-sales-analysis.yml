@@ -24,6 +24,8 @@ jobs:
         run: pip install -r requirements.txt
       - name: Download, clean, analyze and export
         run: python src/analyze.py
+      - name: Validate generated outputs
+        run: python src/validate_outputs.py
       - name: Upload analysis outputs
         uses: actions/upload-artifact@v4
         with:
