@@ -31,6 +31,13 @@ A data analytics capstone exploring mutual fund information through data prepara
 
 *The repository is temporarily private while I review its dataset provenance and documentation.*
 
+## Additional Analytics Project
+
+### Retail Sales Analytics — Python & SQL
+An end-to-end case study with a transparent synthetic dataset, KPI definitions, data-quality checklist, monthly and regional analysis, customer repeat-purchase analysis, Pandas workflow and SQL queries.
+
+[Explore the case study](projects/retail-sales-analytics/README.md) · [Open portfolio website](https://akashjaiswal488.github.io/akashjaiswal488/)
+
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/akash-jaiswal-120363398)
