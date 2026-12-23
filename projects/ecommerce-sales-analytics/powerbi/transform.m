@@ -1,6 +1,8 @@
+// Create a Power Query text parameter named pSalesCsvPath and paste the
+// full path to outputs/cleaned_sales.csv into it before refreshing.
 let
     Source = Csv.Document(
-        File.Contents("C:\\YOUR\\PATH\\projects\\ecommerce-sales-analytics\\outputs\\cleaned_sales.csv"),
+        File.Contents(pSalesCsvPath),
         [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
     ),
     Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
@@ -10,6 +12,11 @@ let
         {"CustomerID", Int64.Type}, {"Country", type text}, {"Revenue", Currency.Type},
         {"YearMonth", type text}, {"Year", Int64.Type}, {"Month", Int64.Type},
         {"DayName", type text}, {"Hour", Int64.Type}
+    }),
+    CleanText = Table.TransformColumns(Types,{
+        {"InvoiceNo", each Text.Trim(_), type text},
+        {"StockCode", each Text.Trim(_), type text},
+        {"Country", each Text.Trim(_), type text}
     })
 in
-    Types
+    CleanText
