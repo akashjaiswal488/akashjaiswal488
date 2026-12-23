@@ -1,0 +1,22 @@
+Total Revenue GBP = SUM(sales[Revenue])
+Total Orders = DISTINCTCOUNT(sales[InvoiceNo])
+Units Sold = SUM(sales[Quantity])
+Unique Products = DISTINCTCOUNT(sales[StockCode])
+Identified Customers = DISTINCTCOUNT(sales[CustomerID])
+Average Order Value GBP =
+DIVIDE(
+    [Total Revenue GBP],
+    [Total Orders]
+)
+Revenue per Identified Customer GBP =
+DIVIDE([Total Revenue GBP], [Identified Customers])
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(sales[CustomerID]),
+        CALCULATE(DISTINCTCOUNT(sales[InvoiceNo])) > 1
+            && NOT ISBLANK(sales[CustomerID])
+    )
+)
+Repeat Customer Rate =
+DIVIDE([Repeat Customers], [Identified Customers])
