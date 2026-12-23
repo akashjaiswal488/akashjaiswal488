@@ -34,7 +34,7 @@ def main() -> None:
     numeric = X.select_dtypes(include=["number"]).columns.tolist()
     categorical = X.select_dtypes(exclude=["number"]).columns.tolist()
 
-    preprocess = ColumnTransformer([
+    def make_preprocessor():\n        return ColumnTransformer([
         ("numeric", Pipeline([
             ("imputer", SimpleImputer(strategy="median")),
             ("scaler", StandardScaler()),
@@ -60,7 +60,7 @@ def main() -> None:
     MODELS.mkdir(exist_ok=True)
     OUT.mkdir(exist_ok=True)
     for name, estimator in candidates.items():
-        model = Pipeline([("preprocess", preprocess), ("model", estimator)])
+        model = Pipeline([("preprocess", make_preprocessor()), ("model", estimator)])
         model.fit(X_train, y_train)
         pred = model.predict(X_test)
         probability = model.predict_proba(X_test)[:, 1] if hasattr(model, "predict_proba") else None
