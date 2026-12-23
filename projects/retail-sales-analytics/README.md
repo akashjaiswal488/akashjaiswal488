@@ -21,9 +21,12 @@ The included 120-row order dataset is **synthetic and generated for this portfol
 ```text
 retail-sales-analytics/
 ├── data/retail_orders.csv
-├── notebooks/                 # add exploratory notebook here
+├── notebooks/                 # space for exploratory notebook
+├── outputs/                    # generated CSV summaries and PNG charts
+├── powerbi/                    # DAX measures and dashboard build guide
 ├── sql/analysis.sql
 ├── src/analyze_sales.py
+├── requirements.txt
 └── README.md
 ```
 
@@ -49,7 +52,7 @@ Run the SQL in `sql/analysis.sql` after importing the CSV into a table named `re
 - **Average order value (AOV)** = net sales ÷ distinct orders.
 - **Repeat customer** = customer with more than one distinct order in the dataset.
 
-## Suggested dashboard pages
+## Power BI starter\n\nA dashboard specification and DAX measures are included in `powerbi/`. They are implementation guidance; a finished `.pbix` file is not included.\n\n## Suggested dashboard pages
 
 1. **Executive overview:** net sales, orders, AOV, units sold and monthly trend.
 2. **Product & region:** category and regional sales contribution, ranking and filters.
