@@ -1,0 +1,35 @@
+-- Create a Date table and relate Date[Date] to retail_orders[order_date].
+Net Sales =
+SUMX(
+    retail_orders,
+    retail_orders[quantity] * retail_orders[unit_price] * (1 - retail_orders[discount_pct])
+)
+
+Gross Sales =
+SUMX(retail_orders, retail_orders[quantity] * retail_orders[unit_price])
+
+Discount Value =
+[Gross Sales] - [Net Sales]
+
+Orders =
+DISTINCTCOUNT(retail_orders[order_id])
+
+Customers =
+DISTINCTCOUNT(retail_orders[customer_id])
+
+Units Sold =
+SUM(retail_orders[quantity])
+
+Average Order Value =
+DIVIDE([Net Sales], [Orders])
+
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(retail_orders[customer_id]),
+        CALCULATE(DISTINCTCOUNT(retail_orders[order_id])) > 1
+    )
+)
+
+Repeat Customer Rate =
+DIVIDE([Repeat Customers], [Customers])
