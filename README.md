@@ -1,16 +1,41 @@
-## Hi there 👋
+# Akash Jaiswal
 
-<!--
-**akashjaiswal488/akashjaiswal488** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analytics | AI & Machine Learning**
 
-Here are some ideas to get you started:
+Engineering student interested in using data to understand real-world problems and building practical, data-driven solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring datasets, uncovering patterns, creating visual reports, and learning how intelligent systems can turn information into useful decisions.
+
+---
+
+## Focus Areas
+
+- **Data Analytics** — data cleaning, exploratory analysis, and extracting meaningful insights
+- **Data Visualization** — dashboards and clear, decision-oriented reporting
+- **AI & Machine Learning** — learning model development, evaluation, and practical applications
+- **Continuous Learning** — strengthening my technical foundation through hands-on projects
+
+## Tools & Technologies
+
+| Area | Tools |
+|---|---|
+| Programming & analysis | Python, SQL |
+| Data handling | Pandas, NumPy |
+| Visualization | Power BI, Matplotlib |
+| Workflow | Jupyter Notebook, Git, GitHub |
+
+## Selected Work
+
+### Mutual Fund Analytics Platform
+A data analytics capstone exploring mutual fund information through data preparation, exploratory analysis, SQL queries, financial metrics, and Power BI dashboards.
+
+*The repository is temporarily private while I review its dataset provenance and documentation.*
+
+## Connect
+
+- [LinkedIn](https://linkedin.com/in/akash-jaiswal-120363398)
+- [GitHub](https://github.com/akashjaiswal488)
+
+---
+
+*Learning continuously. Building thoughtfully. Improving with every project.*
