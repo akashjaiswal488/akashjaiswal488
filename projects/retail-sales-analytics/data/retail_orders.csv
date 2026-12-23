@@ -1,0 +1,121 @@
+order_id,order_date,region,city,customer_id,segment,category,product,quantity,unit_price,discount_pct,payment_method
+ORD0001,2024-08-12,South,Bengaluru,C014,Corporate,Furniture,Study Desk,2,5299,0.05,Card
+ORD0002,2024-03-23,West,Pune,C027,Small Business,Office Supplies,Notebook Set,3,249,0.1,Net Banking
+ORD0003,2024-10-07,West,Pune,C040,Consumer,Office Supplies,Pen Pack,4,149,0.15,Cash on Delivery
+ORD0004,2024-05-18,East,Kolkata,C006,Corporate,Furniture,Study Desk,5,5299,0,UPI
+ORD0005,2024-12-02,North,Delhi,C019,Small Business,Office Supplies,Notebook Set,1,249,0.05,Card
+ORD0006,2024-07-13,North,Delhi,C032,Consumer,Office Supplies,Pen Pack,2,149,0.1,Net Banking
+ORD0007,2024-02-24,West,Mumbai,C045,Corporate,Furniture,Office Chair,3,6499,0.15,Cash on Delivery
+ORD0008,2024-09-08,South,Bengaluru,C011,Small Business,Office Supplies,Notebook Set,4,249,0,UPI
+ORD0009,2024-04-19,South,Bengaluru,C024,Consumer,Office Supplies,Pen Pack,5,149,0.05,Card
+ORD0010,2024-11-03,West,Pune,C037,Corporate,Furniture,Office Chair,1,6499,0.1,Net Banking
+ORD0011,2024-06-14,East,Kolkata,C003,Small Business,Technology,Keyboard,2,1299,0.15,Cash on Delivery
+ORD0012,2024-01-25,East,Kolkata,C016,Consumer,Office Supplies,Pen Pack,3,149,0,UPI
+ORD0013,2024-08-09,North,Delhi,C029,Corporate,Furniture,Office Chair,4,6499,0.05,Card
+ORD0014,2024-03-20,West,Mumbai,C042,Small Business,Technology,Keyboard,5,1299,0.1,Net Banking
+ORD0015,2024-10-04,West,Mumbai,C008,Consumer,Technology,USB Hub,1,899,0.15,Cash on Delivery
+ORD0016,2024-05-15,South,Bengaluru,C021,Corporate,Furniture,Office Chair,2,6499,0,UPI
+ORD0017,2024-12-26,West,Pune,C034,Small Business,Technology,Keyboard,3,1299,0.05,Card
+ORD0018,2024-07-10,West,Pune,C047,Consumer,Technology,USB Hub,4,899,0.1,Net Banking
+ORD0019,2024-02-21,East,Kolkata,C013,Corporate,Office Supplies,Desk Organizer,5,499,0.15,Cash on Delivery
+ORD0020,2024-09-05,North,Delhi,C026,Small Business,Technology,Keyboard,1,1299,0,UPI
+ORD0021,2024-04-16,North,Delhi,C039,Consumer,Technology,USB Hub,2,899,0.05,Card
+ORD0022,2024-11-27,West,Mumbai,C005,Corporate,Office Supplies,Desk Organizer,3,499,0.1,Net Banking
+ORD0023,2024-06-11,South,Bengaluru,C018,Small Business,Technology,Wireless Mouse,4,799,0.15,Cash on Delivery
+ORD0024,2024-01-22,South,Bengaluru,C031,Consumer,Technology,USB Hub,5,899,0,UPI
+ORD0025,2024-08-06,West,Pune,C044,Corporate,Office Supplies,Desk Organizer,1,499,0.05,Card
+ORD0026,2024-03-17,East,Kolkata,C010,Small Business,Technology,Wireless Mouse,2,799,0.1,Net Banking
+ORD0027,2024-10-01,East,Kolkata,C023,Consumer,Furniture,Study Desk,3,5299,0.15,Cash on Delivery
+ORD0028,2024-05-12,North,Delhi,C036,Corporate,Office Supplies,Desk Organizer,4,499,0,UPI
+ORD0029,2024-12-23,West,Mumbai,C002,Small Business,Technology,Wireless Mouse,5,799,0.05,Card
+ORD0030,2024-07-07,West,Mumbai,C015,Consumer,Furniture,Study Desk,1,5299,0.1,Net Banking
+ORD0031,2024-02-18,South,Bengaluru,C028,Corporate,Office Supplies,Notebook Set,2,249,0.15,Cash on Delivery
+ORD0032,2024-09-02,West,Pune,C041,Small Business,Technology,Wireless Mouse,3,799,0,UPI
+ORD0033,2024-04-13,West,Pune,C007,Consumer,Furniture,Study Desk,4,5299,0.05,Card
+ORD0034,2024-11-24,East,Kolkata,C020,Corporate,Office Supplies,Notebook Set,5,249,0.1,Net Banking
+ORD0035,2024-06-08,North,Delhi,C033,Small Business,Office Supplies,Pen Pack,1,149,0.15,Cash on Delivery
+ORD0036,2024-01-19,North,Delhi,C046,Consumer,Furniture,Study Desk,2,5299,0,UPI
+ORD0037,2024-08-03,West,Mumbai,C012,Corporate,Office Supplies,Notebook Set,3,249,0.05,Card
+ORD0038,2024-03-14,South,Bengaluru,C025,Small Business,Office Supplies,Pen Pack,4,149,0.1,Net Banking
+ORD0039,2024-10-25,South,Bengaluru,C038,Consumer,Furniture,Office Chair,5,6499,0.15,Cash on Delivery
+ORD0040,2024-05-09,West,Pune,C004,Corporate,Office Supplies,Notebook Set,1,249,0,UPI
+ORD0041,2024-12-20,East,Kolkata,C017,Small Business,Office Supplies,Pen Pack,2,149,0.05,Card
+ORD0042,2024-07-04,East,Kolkata,C030,Consumer,Furniture,Office Chair,3,6499,0.1,Net Banking
+ORD0043,2024-02-15,North,Delhi,C043,Corporate,Technology,Keyboard,4,1299,0.15,Cash on Delivery
+ORD0044,2024-09-26,West,Mumbai,C009,Small Business,Office Supplies,Pen Pack,5,149,0,UPI
+ORD0045,2024-04-10,West,Mumbai,C022,Consumer,Furniture,Office Chair,1,6499,0.05,Card
+ORD0046,2024-11-21,South,Bengaluru,C035,Corporate,Technology,Keyboard,2,1299,0.1,Net Banking
+ORD0047,2024-06-05,West,Pune,C001,Small Business,Technology,USB Hub,3,899,0.15,Cash on Delivery
+ORD0048,2024-01-16,West,Pune,C014,Consumer,Furniture,Office Chair,4,6499,0,UPI
+ORD0049,2024-08-27,East,Kolkata,C027,Corporate,Technology,Keyboard,5,1299,0.05,Card
+ORD0050,2024-03-11,North,Delhi,C040,Small Business,Technology,USB Hub,1,899,0.1,Net Banking
+ORD0051,2024-10-22,North,Delhi,C006,Consumer,Office Supplies,Desk Organizer,2,499,0.15,Cash on Delivery
+ORD0052,2024-05-06,West,Mumbai,C019,Corporate,Technology,Keyboard,3,1299,0,UPI
+ORD0053,2024-12-17,South,Bengaluru,C032,Small Business,Technology,USB Hub,4,899,0.05,Card
+ORD0054,2024-07-01,South,Bengaluru,C045,Consumer,Office Supplies,Desk Organizer,5,499,0.1,Net Banking
+ORD0055,2024-02-12,West,Pune,C011,Corporate,Technology,Wireless Mouse,1,799,0.15,Cash on Delivery
+ORD0056,2024-09-23,East,Kolkata,C024,Small Business,Technology,USB Hub,2,899,0,UPI
+ORD0057,2024-04-07,East,Kolkata,C037,Consumer,Office Supplies,Desk Organizer,3,499,0.05,Card
+ORD0058,2024-11-18,North,Delhi,C003,Corporate,Technology,Wireless Mouse,4,799,0.1,Net Banking
+ORD0059,2024-06-02,West,Mumbai,C016,Small Business,Furniture,Study Desk,5,5299,0.15,Cash on Delivery
+ORD0060,2024-01-13,West,Mumbai,C029,Consumer,Office Supplies,Desk Organizer,1,499,0,UPI
+ORD0061,2024-08-24,South,Bengaluru,C042,Corporate,Technology,Wireless Mouse,2,799,0.05,Card
+ORD0062,2024-03-08,West,Pune,C008,Small Business,Furniture,Study Desk,3,5299,0.1,Net Banking
+ORD0063,2024-10-19,West,Pune,C021,Consumer,Office Supplies,Notebook Set,4,249,0.15,Cash on Delivery
+ORD0064,2024-05-03,East,Kolkata,C034,Corporate,Technology,Wireless Mouse,5,799,0,UPI
+ORD0065,2024-12-14,North,Delhi,C047,Small Business,Furniture,Study Desk,1,5299,0.05,Card
+ORD0066,2024-07-25,North,Delhi,C013,Consumer,Office Supplies,Notebook Set,2,249,0.1,Net Banking
+ORD0067,2024-02-09,West,Mumbai,C026,Corporate,Office Supplies,Pen Pack,3,149,0.15,Cash on Delivery
+ORD0068,2024-09-20,South,Bengaluru,C039,Small Business,Furniture,Study Desk,4,5299,0,UPI
+ORD0069,2024-04-04,South,Bengaluru,C005,Consumer,Office Supplies,Notebook Set,5,249,0.05,Card
+ORD0070,2024-11-15,West,Pune,C018,Corporate,Office Supplies,Pen Pack,1,149,0.1,Net Banking
+ORD0071,2024-06-26,East,Kolkata,C031,Small Business,Furniture,Office Chair,2,6499,0.15,Cash on Delivery
+ORD0072,2024-01-10,East,Kolkata,C044,Consumer,Office Supplies,Notebook Set,3,249,0,UPI
+ORD0073,2024-08-21,North,Delhi,C010,Corporate,Office Supplies,Pen Pack,4,149,0.05,Card
+ORD0074,2024-03-05,West,Mumbai,C023,Small Business,Furniture,Office Chair,5,6499,0.1,Net Banking
+ORD0075,2024-10-16,West,Mumbai,C036,Consumer,Technology,Keyboard,1,1299,0.15,Cash on Delivery
+ORD0076,2024-05-27,South,Bengaluru,C002,Corporate,Office Supplies,Pen Pack,2,149,0,UPI
+ORD0077,2024-12-11,West,Pune,C015,Small Business,Furniture,Office Chair,3,6499,0.05,Card
+ORD0078,2024-07-22,West,Pune,C028,Consumer,Technology,Keyboard,4,1299,0.1,Net Banking
+ORD0079,2024-02-06,East,Kolkata,C041,Corporate,Technology,USB Hub,5,899,0.15,Cash on Delivery
+ORD0080,2024-09-17,North,Delhi,C007,Small Business,Furniture,Office Chair,1,6499,0,UPI
+ORD0081,2025-04-01,North,Delhi,C020,Consumer,Technology,Keyboard,2,1299,0.05,Card
+ORD0082,2025-11-12,West,Mumbai,C033,Corporate,Technology,USB Hub,3,899,0.1,Net Banking
+ORD0083,2025-06-23,South,Bengaluru,C046,Small Business,Office Supplies,Desk Organizer,4,499,0.15,Cash on Delivery
+ORD0084,2025-01-07,South,Bengaluru,C012,Consumer,Technology,Keyboard,5,1299,0,UPI
+ORD0085,2025-08-18,West,Pune,C025,Corporate,Technology,USB Hub,1,899,0.05,Card
+ORD0086,2025-03-02,East,Kolkata,C038,Small Business,Office Supplies,Desk Organizer,2,499,0.1,Net Banking
+ORD0087,2025-10-13,East,Kolkata,C004,Consumer,Technology,Wireless Mouse,3,799,0.15,Cash on Delivery
+ORD0088,2025-05-24,North,Delhi,C017,Corporate,Technology,USB Hub,4,899,0,UPI
+ORD0089,2025-12-08,West,Mumbai,C030,Small Business,Office Supplies,Desk Organizer,5,499,0.05,Card
+ORD0090,2025-07-19,West,Mumbai,C043,Consumer,Technology,Wireless Mouse,1,799,0.1,Net Banking
+ORD0091,2025-02-03,South,Bengaluru,C009,Corporate,Furniture,Study Desk,2,5299,0.15,Cash on Delivery
+ORD0092,2025-09-14,West,Pune,C022,Small Business,Office Supplies,Desk Organizer,3,499,0,UPI
+ORD0093,2025-04-25,West,Pune,C035,Consumer,Technology,Wireless Mouse,4,799,0.05,Card
+ORD0094,2025-11-09,East,Kolkata,C001,Corporate,Furniture,Study Desk,5,5299,0.1,Net Banking
+ORD0095,2025-06-20,North,Delhi,C014,Small Business,Office Supplies,Notebook Set,1,249,0.15,Cash on Delivery
+ORD0096,2025-01-04,North,Delhi,C027,Consumer,Technology,Wireless Mouse,2,799,0,UPI
+ORD0097,2025-08-15,West,Mumbai,C040,Corporate,Furniture,Study Desk,3,5299,0.05,Card
+ORD0098,2025-03-26,South,Bengaluru,C006,Small Business,Office Supplies,Notebook Set,4,249,0.1,Net Banking
+ORD0099,2025-10-10,South,Bengaluru,C019,Consumer,Office Supplies,Pen Pack,5,149,0.15,Cash on Delivery
+ORD0100,2025-05-21,West,Pune,C032,Corporate,Furniture,Study Desk,1,5299,0,UPI
+ORD0101,2025-12-05,East,Kolkata,C045,Small Business,Office Supplies,Notebook Set,2,249,0.05,Card
+ORD0102,2025-07-16,East,Kolkata,C011,Consumer,Office Supplies,Pen Pack,3,149,0.1,Net Banking
+ORD0103,2025-02-27,North,Delhi,C024,Corporate,Furniture,Office Chair,4,6499,0.15,Cash on Delivery
+ORD0104,2025-09-11,West,Mumbai,C037,Small Business,Office Supplies,Notebook Set,5,249,0,UPI
+ORD0105,2025-04-22,West,Mumbai,C003,Consumer,Office Supplies,Pen Pack,1,149,0.05,Card
+ORD0106,2025-11-06,South,Bengaluru,C016,Corporate,Furniture,Office Chair,2,6499,0.1,Net Banking
+ORD0107,2025-06-17,West,Pune,C029,Small Business,Technology,Keyboard,3,1299,0.15,Cash on Delivery
+ORD0108,2025-01-01,West,Pune,C042,Consumer,Office Supplies,Pen Pack,4,149,0,UPI
+ORD0109,2025-08-12,East,Kolkata,C008,Corporate,Furniture,Office Chair,5,6499,0.05,Card
+ORD0110,2025-03-23,North,Delhi,C021,Small Business,Technology,Keyboard,1,1299,0.1,Net Banking
+ORD0111,2025-10-07,North,Delhi,C034,Consumer,Technology,USB Hub,2,899,0.15,Cash on Delivery
+ORD0112,2025-05-18,West,Mumbai,C047,Corporate,Furniture,Office Chair,3,6499,0,UPI
+ORD0113,2025-12-02,South,Bengaluru,C013,Small Business,Technology,Keyboard,4,1299,0.05,Card
+ORD0114,2025-07-13,South,Bengaluru,C026,Consumer,Technology,USB Hub,5,899,0.1,Net Banking
+ORD0115,2025-02-24,West,Pune,C039,Corporate,Office Supplies,Desk Organizer,1,499,0.15,Cash on Delivery
+ORD0116,2025-09-08,East,Kolkata,C005,Small Business,Technology,Keyboard,2,1299,0,UPI
+ORD0117,2025-04-19,East,Kolkata,C018,Consumer,Technology,USB Hub,3,899,0.05,Card
+ORD0118,2025-11-03,North,Delhi,C031,Corporate,Office Supplies,Desk Organizer,4,499,0.1,Net Banking
+ORD0119,2025-06-14,West,Mumbai,C044,Small Business,Technology,Wireless Mouse,5,799,0.15,Cash on Delivery
+ORD0120,2025-01-25,West,Mumbai,C010,Consumer,Technology,USB Hub,1,899,0,UPI
