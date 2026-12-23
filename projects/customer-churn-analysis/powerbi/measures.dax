@@ -1,0 +1,12 @@
+Customers = DISTINCTCOUNT(telco_churn[customerID])
+
+Churned Customers =
+CALCULATE([Customers], telco_churn[Churn] = "Yes")
+
+Churn Rate = DIVIDE([Churned Customers], [Customers])
+
+Average Tenure = AVERAGE(telco_churn[tenure])
+
+Average Monthly Charges = AVERAGE(telco_churn[MonthlyCharges])
+
+Average Total Charges = AVERAGE(telco_churn[TotalCharges])
